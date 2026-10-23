@@ -581,6 +581,24 @@ body {
     overflow: hidden;
 }
 
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-type {
+    font-size: 0.8rem;
+    font-weight: 500;
+    opacity: 0.7;
+}
+
 .img-placeholder {
     width: 100%;
     height: 100%;
@@ -617,6 +635,7 @@ body {
 
 .tech-stack {
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;
     margin-bottom: 20px;
     font-size: 0.8rem;
